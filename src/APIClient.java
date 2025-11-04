@@ -53,8 +53,15 @@ class APIClient {
             double tasaConversion = jsonObject.getDouble("conversion_rate");
             double cantidadConvertida = amount * tasaConversion;
 
-            // Retorna el Record con los datos de la conversión
-            return new ConversionResult(from, to, amount, tasaConversion, cantidadConvertida);
+            // Retorna el Record con 6 parámetros, usando 'null' para la fecha/hora temporalmente
+            return new ConversionResult(
+                    from,
+                    to,
+                    amount,
+                    tasaConversion,
+                    cantidadConvertida,
+                    null // <--- AÑADE ESTE 'null'
+            );
 
         } catch (IOException e) {
             throw new ConversionException("Error de red o I/O: " + e.getMessage());

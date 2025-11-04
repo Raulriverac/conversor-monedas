@@ -1,0 +1,42 @@
+[
+    {
+        "monedaOrigen": "USD",
+        "cantidadOriginal": 10,
+        "tasaConversion": 941.9073,
+        "fechaHora": "2025-11-04T00:32:12.6099474",
+        "monedaDestino": "CLP",
+        "cantidadConvertida": 9419.073
+    },
+    {
+        "monedaOrigen": "CLP",
+        "cantidadOriginal": 20000,
+        "tasaConversion": 0.001062,
+        "fechaHora": "2025-11-04T00:32:29.7761451",
+        "monedaDestino": "USD",
+        "cantidadConvertida": 21.24
+    },
+    {
+        "monedaOrigen": "USD",
+        "cantidadOriginal": 30,
+        "tasaConversion": 18.4961,
+        "fechaHora": "2025-11-04T00:32:38.5293498",
+        "monedaDestino": "MXN",
+        "cantidadConvertida": 554.8829999999999
+    },
+    {
+        "monedaOrigen": "MXN",
+        "cantidadOriginal": 30,
+        "tasaConversion": 0.05407,
+        "fechaHora": "2025-11-04T00:32:46.8527882",
+        "monedaDestino": "USD",
+        "cantidadConvertida": 1.6221
+    },
+    {
+        "monedaOrigen": "USD",
+        "cantidadOriginal": 40,
+        "tasaConversion": 5.3593,
+        "fechaHora": "2025-11-04T00:33:05.2164001",
+        "monedaDestino": "BRL",
+        "cantidadConvertida": 214.372
+    }
+]
